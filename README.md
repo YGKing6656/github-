@@ -1,6 +1,6 @@
 # GitHub 收藏 · 按分类整理
 
-整理时间：2026-12-02，共 42 个。收藏序号不变，括号里是原来的批次 / 来源，方便对照。每个链接单独占一行，前后留空行，方便复制。
+整理时间：2026-12-02，共 43 个。收藏序号不变，括号里是原来的批次 / 来源，方便对照。每个链接单独占一行，前后留空行，方便复制。
 
 ---
 
@@ -182,7 +182,7 @@ https://github.com/alexgaoth/awesome-reverse-engineered
 
 ---
 
-## 二、AI 编程助手（5 个）
+## 二、AI 编程助手（6 个）
 
 **收藏 1（原项目 8）· deepseek-ai/dsh-superagent-prototype**（TypeScript，11k–11.7k star，2026-11-01 单日 +6,097）
 
@@ -213,6 +213,12 @@ https://github.com/AlmogBaku/debug-skill
 https://github.com/AI4XE/Parallax
 
 给 AI 编程助手加的一层“放手开发”插件，支持 Claude Code、DeepSeek Harness、VS Code Copilot：你不用把需求想得很清楚，随口说想要什么、回答几个选择题，剩下的就交给一个智能体小队——先做计划、再独立审查、换一个干净会话执行、独立验收、最后按范围提交，中间不用你盯着。适合天天用 AI 写代码、想把“随口一说”变成“交活走人”的人。注意：有中文文档；默认是单人 solo 模式。
+
+**收藏 43（根据收藏猜你喜欢 2026-12-02 继续批 3 第 1）· sandbox-quantum/switch**（Python，5,022 star，2026-12-02 API 核实，2026-07-16 创建，许可证未显示）
+
+https://github.com/sandbox-quantum/switch
+
+一个开源的多 agent 编排平台：把 Claude Code、Codex、Gemini、Cursor、GitHub Copilot 或者你自己的 agent，直接变成 Slack、Teams、Discord、Telegram、Mattermost 群聊里的“AI 队友”，在群里就能指派任务、它干完回来汇报，还能接 GitHub、Jira、Notion、Linear、Google Workspace 这些工具，MCP 也能挂上去。自己搭服务器就能跑，也有云端版在做。适合想让好几个 agent 在团队群聊里并行干活、互相配合的人。注意：许可证字段在 GitHub API 里没显示，用之前自己看一眼仓库里的 LICENSE。
 
 ---
 
