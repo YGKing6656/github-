@@ -1,10 +1,10 @@
 # GitHub 收藏 · 按分类整理
 
-整理时间：2026-12-02，共 40 个。收藏序号不变，括号里是原来的批次 / 来源，方便对照。每个链接单独占一行，前后留空行，方便复制。
+整理时间：2026-12-02，共 42 个。收藏序号不变，括号里是原来的批次 / 来源，方便对照。每个链接单独占一行，前后留空行，方便复制。
 
 ---
 
-## 一、游戏逆向与安全（27 个）
+## 一、游戏逆向与安全（29 个）
 
 **收藏 4（原项目 16）· morluto/rea**（TypeScript，421k+ star，2026-11-02/03）
 
@@ -167,6 +167,18 @@ https://github.com/fuqiuluo/amice
 https://github.com/vmoranv/jshookmcp
 
 给 AI agent 用的逆向工作台 MCP 服务器：一个服务器里塞了 735 个工具、覆盖 36 个方向——勾页面、抓网络包、给混淆过的 JS 包脱壳、反汇编 WASM、给进程插桩，都能走这一个口子。agent 按要干的事现查现调，不用把几百个工具定义全塞进上下文。只分析自己拥有或已获授权的目标。
+
+**收藏 41（根据收藏猜你喜欢 2026-12-02 继续批 2 第 1）· ljagiello/ctf-skills**（Python，3,828 star，2026-12-02 API 核实，2026-02-01 创建，MIT）
+
+https://github.com/ljagiello/ctf-skills
+
+一套给 AI agent 用的 CTF 解题 skill，覆盖 web 渗透、二进制 pwn、密码学、逆向工程、取证、OSINT，好几个方向，一条命令就能装：npx skills add ljagiello/ctf-skills。它还自带一个装工具的脚本 install_ctf_tools.sh，比赛前跑一遍就把 Python、apt、brew、Go、Ruby 那几套常用工具一次性装好，还能先 --dry-run 预览、--verify 检查缺了什么。适合平时打 CTF、或者想让 agent 按正规套路自己拆题的人，逆向只是其中一块，pwn、密码、取证这几条线也能顺手补上。注意：只用在 CTF 比赛和靶场环境里，别拿去碰没授权的真网站。
+
+**收藏 42（根据收藏猜你喜欢 2026-12-02 继续批 2 第 2）· alexgaoth/awesome-reverse-engineered**（Python，1,634 star，2026-12-02 API 核实，2026-10-11 创建，MIT）
+
+https://github.com/alexgaoth/awesome-reverse-engineered
+
+一个索引站 + skill：收了 17,641 个开源工具，这些工具之所以存在，都是因为有人先把某个闭源应用、API、设备、协议、文件格式、游戏或者 AI 产品逆向了一遍，再照着重做出来的。口号就是“别重复逆向两次”——想找某个东西有没有人已经逆向过、现成的开源平替在哪，直接上它的搜索站查，或者一条命令 npx skills add alexgaoth/awesome-reverse-engineered 挂给 agent，让 agent 自己去翻。每天夜间自动刷新收录。适合平时总在找“这个闭源东西有没有开源实现”的人，收藏里的 rea、craft-anything 都是干这行的，这个是反过来用的“别人已经逆向好的成果目录”。注意：它本身是个索引清单，不是工具；数据是 MIT + CC0。
 
 ---
 
